@@ -128,12 +128,13 @@ p b,p strong{color:var(--tx);font-weight:700}
 .row h3{font-size:19px;font-weight:700;line-height:1.25}
 .row p{font-size:16px;margin-top:4px;line-height:1.4}
 .oferta .more{margin-top:28px}
-.reel{margin:26px -22px 0;padding:0 22px 6px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel{margin:26px -22px 0;padding:0 22px 6px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:22px;scrollbar-width:none}
 .reel::-webkit-scrollbar{display:none}
 .reel figure{flex:0 0 74%;scroll-snap-align:start}
 .reel .shot{aspect-ratio:9/15;border-radius:6px;overflow:hidden;background:#000;border:1px solid var(--line)}
 .reel .shot img{width:100%;height:100%;object-fit:cover}
 .reel figcaption{margin-top:10px;font-family:var(--m);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2)}
+.reel figure p{margin-top:4px;font-size:16px;line-height:1.4}
 .swipe{margin-top:10px;font-family:var(--m);font-size:13px;color:var(--mute);text-align:right}
 
 /* depoimentos */
@@ -244,7 +245,7 @@ h1{font-size:60px}h2{font-size:46px}p{font-size:18px}
 .oferta>*{grid-column:1}
 .oferta .data{grid-column:2;grid-row:1/span 3;margin-top:0;align-self:start}
 .oferta .more{grid-column:1/-1;max-width:720px;margin-top:56px}
-.reel{grid-column:1/-1;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;overflow:visible;max-width:900px}
+.reel{grid-column:1/-1;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;overflow:visible}
 .swipe{display:none}
 .row{grid-template-columns:170px minmax(0,1fr);padding:24px}
 .row .v{font-size:44px}
@@ -345,11 +346,12 @@ footer{flex-direction:row;justify-content:space-between;align-items:center;paddi
 <div class="row"><div class="v w">9m06</div><div><h3>Tempo médio de espera da loja.</h3><p>Quanto os entregadores esperaram ali nos últimos registros.</p></div></div>
 <div class="row"><div class="v">R$2,15<span style="display:block;font-size:.5em">/km</span></div><div><h3>Valor por km da corrida.</h3><p>Pra não cair em "27 reais" que na verdade são 29 km.</p></div></div>
 </div>
-<p class="more">E quando abrir o app, você vê o mapa de calor com onde o iFood está tocando mais, o ranking das lojas com maior e menor espera agora e os seus próprios registros.</p>
+<p class="more">E quando abrir o app, você vê onde o iFood está tocando mais, filtra só as lojas com espera curta, confere tudo da loja antes de ir e sabe quais mais seguram entregador.</p>
 <div class="reel">
-<figure><div class="shot"><img src="lp/mapa-calor.png" alt="Mapa de calor" style="object-position:50% 40%"></div><figcaption>Mapa de calor</figcaption></figure>
-<figure><div class="shot"><img src="lp/ranking-real.png" alt="Ranking de lojas" style="object-position:50% 8%"></div><figcaption>Ranking</figcaption></figure>
-<figure><div class="shot"><img src="lp/registros-real.png" alt="Seus registros" style="object-position:50% 8%"></div><figcaption>Seus registros</figcaption></figure>
+<figure><div class="shot"><img src="lp/mapa-demanda.jpg" alt="Mapa de calor da demanda nos últimos 60 minutos" loading="lazy"></div><figcaption>Mapa de calor</figcaption><p>Onde tem pedido agora.</p></figure>
+<figure><div class="shot"><img src="lp/filtro-espera.jpg" alt="Filtro de tempo de espera no mapa: menos de 5, 10 ou 15 minutos" loading="lazy"></div><figcaption>Filtro de espera</figcaption><p>Só lojas com menos de 5, 10 ou 15 min.</p></figure>
+<figure><div class="shot"><img src="lp/detalhes-loja.jpg" alt="Detalhes da loja: espera média, demanda, nota, chance de agrupar e comentários" loading="lazy"></div><figcaption>Detalhes da loja</figcaption><p>Espera, nota e comentários antes de ir.</p></figure>
+<figure><div class="shot"><img src="lp/ranking-real.png" alt="Ranking das lojas com maior e menor espera" loading="lazy" style="object-position:50% 18%"></div><figcaption>Ranking</figcaption><p>As lojas que mais seguram e as mais rápidas.</p></figure>
 </div>
 <div class="swipe">arrasta →</div>
 </section>
